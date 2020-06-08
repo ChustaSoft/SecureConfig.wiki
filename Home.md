@@ -1,21 +1,21 @@
 # SecureConfig
 Tool to give security to the configurations of an ASPNET Core application by encrypting sensitive information and handling in a secure way
 
-Prerequisites:
+## Prerequisites:
 · Versions 2.x.x
  - NET Core 2.2 and above
 
 
-· Description:
+### · Description:
 
 This tool allows to encrypt configuration sections on app.settings files, and decrypt the information in runtime adding those configuration as a singleton inside the application.
 
 
-· Getting started:
+### · Getting started:
 
 1. Install ChustaSoft.Tools.SecureConfig package via NuGet Package manager
 
-2. Setup a 32 hexadecimal character private key. (ie: a GUID) in a secure way, ie: as a environment variable
+2. Setup a custom private key in a secure way, ie: as a environment variable. It will be use for encryp/decrypt functionality
 
 3. Create a Settings object inside the project, should match the section that will be encrypted
 
