@@ -1,3 +1,7 @@
+## Version 1.2.1
+
+- Configuration extensions now return the Settings files allowing to be used by the rest of the registrations
+
 ## Version 1.2.0
 
 - NetCore 3.x fix for encryptation mechanism on Program
