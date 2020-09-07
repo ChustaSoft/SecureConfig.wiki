@@ -39,6 +39,16 @@ testApikey corresponds to the secret key created in step 1
 That's all!! :)
 
 
+## Deep configuration:
+
+- By default, the tool is looking for a section called "AppSettings" in the appSettings files, from version [1.2.2](https://github.com/ChustaSoft/SecureConfig/wiki/Release-notes) if a custom section name wants to be specified, it is mandatory to do it at EncryptSettings (Program, Main) and SetUpSecureConfig (ConfigureServices), in example:
+
+  `.EncryptSettings<[TSettings]>(true, "AppSettingsCustomName")`
+  
+  `services.SetUpSecureConfig<[TSettings]>(Configuration, testApikey, "AppSettingsCustomName");`
+
+## Examples:
+
 ### Full example for .NetCore 2.x:
 * https://github.com/ChustaSoft/SecureConfig/tree/master/ChustaSoft.Tools.SecureConfig.NetCore2.TestApi 
 
