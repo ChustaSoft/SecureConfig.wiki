@@ -1,3 +1,6 @@
+## Version 1.2.3
+- Removed unnecessary appSettings development check due to previous change on .NET Core runtime folder management
+
 ## Version 1.2.2
 
 - **Allowed to use custom AppSetting's param name for appSettings sections**:
