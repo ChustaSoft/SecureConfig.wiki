@@ -1,3 +1,6 @@
+## Version 1.2.4
+- Fixed critical bug on UNIX systems where the paths of the appSettings files were not taken properly
+
 ## Version 1.2.3
 - Removed unnecessary appSettings development check due to previous change on .NET Core runtime folder management
 
