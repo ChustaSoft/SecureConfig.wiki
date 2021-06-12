@@ -1,3 +1,6 @@
+## Version 1.3.0
+- Added support to .NET 5.0
+
 ## Version 1.2.4
 - Fixed critical bug on UNIX systems where the paths of the appSettings files were not taken properly
 
