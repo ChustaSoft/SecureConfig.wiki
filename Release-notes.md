@@ -1,3 +1,5 @@
+_From versions > [1.3.0] please check it [changelog](https://github.com/ChustaSoft/SecureConfig/blob/main/changelog.md) file._
+
 ## Version 1.3.0
 - Added support to .NET 5.0
 
